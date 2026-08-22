@@ -24,6 +24,12 @@ I am an **Applied AI Engineer** focused on bridging generative models with relia
 
 ## 🚀 Featured Engineering Systems
 
+### 🚨 [OpsVoice SRE Commander — Autonomous Incident Management](https://github.com/reh1t/opsvoice)
+*An autonomous, voice-driven AI agent for real-time infrastructure triage and remediation.*
+* **Tech Stack:** Python, FastAPI, WebSockets, Next.js, Groq, Pytest (Eval Harness).
+* **Key Highlight:** Implemented strict Eval-Driven Development (EDD) to guarantee zero-hallucination tool calling, allowing the agent to safely execute `fetch_logs` and `execute_rollback` commands during simulated outages.
+
+
 ### 🎙️ [Agent Builder v2 — Real-Time Voice AI Orchestration](https://github.com/reh1t/agent_builder_v2)
 *A high-throughput WebSocket API for deploying low-latency conversational voice agents.*
 * **Tech Stack:** Node.js, Express, WebSockets, FAISS Vector Search, Streaming STT/TTS Pipelines.
